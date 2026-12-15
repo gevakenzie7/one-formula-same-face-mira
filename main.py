@@ -23,6 +23,7 @@ CHECK before accepting: 1) mole on HER left cheek? 2) silver streak visible, sam
 def main():
     assert 1 <= len(ENTRY) <= 1000, "entry must fit the 1000-character cap"
     assert ENTRY.count("Mira") >= 4, "same named character in every scene"
+    assert "silver streak" in ENTRY, "face anchor stays locked"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(ENTRY)
